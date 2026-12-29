@@ -42,7 +42,7 @@ jobs:
       run: npm run test -- --coverage --passWithNoTests
       
     - name: 📊 Upload Coverage to Codecov
-      uses: codecov/codecov-action@v3
+      uses: codecov/codecov-action@v7
       if: always()
       with:
         token: ${{ secrets.CODECOV_TOKEN }}
