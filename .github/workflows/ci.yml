@@ -17,7 +17,7 @@ jobs:
     
     steps:
     - name: 📥 Checkout Repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
       
     - name: 🔧 Setup Node.js ${{ matrix.node-version }}
       uses: actions/setup-node@v4
@@ -58,7 +58,7 @@ jobs:
     
     steps:
     - name: 📥 Checkout Repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
       
     - name: 🔧 Setup Node.js
       uses: actions/setup-node@v4
@@ -91,7 +91,7 @@ jobs:
     
     steps:
     - name: 📥 Checkout Repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
       
     - name: 🚀 Deploy to Vercel Preview
       uses: amondnet/vercel-action@v25
@@ -109,7 +109,7 @@ jobs:
     
     steps:
     - name: 📥 Checkout Repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
       
     - name: 🌐 Deploy to Vercel Production
       uses: amondnet/vercel-action@v25
@@ -126,7 +126,7 @@ jobs:
     
     steps:
     - name: 📥 Checkout Repository
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
       
     - name: 🦀 Setup Rust
       uses: actions-rs/toolchain@v1
