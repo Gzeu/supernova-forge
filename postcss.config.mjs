@@ -2,7 +2,9 @@
 const config = {
   plugins: {
     tailwindcss: {},
-    autoprefixer: {},
+    autoprefixer: {
+      overrideBrowserslist: ['Btoa'] 
+    },
   },
 };
 
