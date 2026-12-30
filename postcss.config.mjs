@@ -3,7 +3,7 @@ const config = {
   plugins: {
     tailwindcss: {},
     autoprefixer: {
-      overrideBrowserslist: ['defaults'] 
+      overrideBrowserslist: ['> 0.2%', 'last 2 versions', 'not dead'] 
     },
   },
 };
